@@ -1,5 +1,5 @@
 # استخدام بيئة PHP الرسمية مع خادم Apache
-FROM php:8.2-apache
+FROM php:8.4-apache
 
 # تثبيت متطلبات النظام وامتدادات قواعد البيانات اللازمة لـ Laravel
 RUN apt-get update && apt-get install -y \

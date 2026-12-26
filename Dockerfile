@@ -42,4 +42,4 @@ EXPOSE 80
 # أمر تشغيل الخادم وتطبيق الجداول تلقائياً
 CMD php artisan storage:link || true && \
     php artisan migrate --force && \
-    apache2-foreground
+    chown -R www-data:www-data database storage && chmod -R 777 database storage && apache2-foreground

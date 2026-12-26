@@ -9,3 +9,5 @@ Route::get('/user', function (Request $request) {
 
 use App\Http\Controllers\CourseController;
 Route::apiResource('courses', CourseController::class);
+Route::post("/register",[\App\Http\Controllers\AuthController::class,"register"]);
+Route::post("/login",[\App\Http\Controllers\AuthController::class,"login"]);

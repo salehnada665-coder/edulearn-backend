@@ -36,6 +36,7 @@ RUN chown -R www-data:www-data /var/www/html/storage /var/www/html/bootstrap/cac
     && chmod -R 775 /var/www/html/storage /var/www/html/bootstrap/cache
 
 # المنفذ الافتراضي
+RUN chown -R www-data:www-data /var/www/html/database && chmod -R 775 /var/www/html/database
 EXPOSE 80
 
 # أمر تشغيل الخادم وتطبيق الجداول تلقائياً
